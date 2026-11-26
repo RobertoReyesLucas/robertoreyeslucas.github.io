@@ -54,14 +54,14 @@ Transparency worried me more. In part three, 86% of my respondents wanted to kno
 
 > *"In theory, almost everyone says they take it into account, but in practice many chatbots still fail on both counts. Transparency at the start and the human way out tend to be sacrificed in an attempt to seem 'smarter', keep the user inside the bot or save on customer service resources."*
 
-I see this as a risky shortcut. Disclosure has been a legal requirement under the EU AI Act since August 2026, and my survey suggests that hiding the way out to a person is exactly what makes users hesitate.
+I see this as a risky shortcut. Disclosure has been a legal requirement under the EU AI Act since August 2026 (European Union, 2024), and my survey suggests that hiding the way out to a person is exactly what makes users hesitate.
 
 ## What This Means for Marketers
 
 Read alongside parts two and three, the interview points to four practical steps for any agency or business setting up an AI funnel:
 
 1. ***Define the first ten minutes before launching.*** Decide who answers a new contact, how quickly, and what happens outside office hours.
-2. ***Train the team and agree on one workflow.*** Drop the parallel spreadsheets, so that every lead lives in the CRM.
+2. ***Train the team and agree on one workflow.*** Drop the parallel spreadsheets, so that every lead lives in the CRM. Agencies should include team training in the proposal, not as an extra.
 3. ***Ask for data progressively.*** Start with simple details, give something useful in return, and leave the budget and phone number until the end.
 4. ***Pass the full context to the person.*** The handoff should include a summary of the conversation, so the customer never has to repeat themselves.
 
@@ -84,3 +84,5 @@ Adam, M., Wessel, M. and Benlian, A. (2021) 'AI-based chatbots in customer servi
 Chatterjee, S., Rana, N.P., Khorana, S., Mikalef, P. and Sharma, A. (2023) 'Assessing organizational users' intentions and behavior to AI integrated CRM systems: a meta-UTAUT approach', *Information Systems Frontiers*, 25(4), pp. 1299–1313.
 
 Davis, F.D. (1989) 'Perceived usefulness, perceived ease of use, and user acceptance of information technology', *MIS Quarterly*, 13(3), pp. 319–340.
+
+European Union (2024) 'Regulation (EU) 2024/1689 of the European Parliament and of the Council laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)', *Official Journal of the European Union*, L series, 12 July.
