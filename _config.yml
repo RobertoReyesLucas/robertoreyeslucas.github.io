@@ -4,6 +4,9 @@ url: https://robertoreyeslucas.github.io
 baseurl: ""
 author: Roberto Reyes Lucas
 lang: en
+
+# Consultation form on /services/ (web3forms.com). Leave empty to fall back to email.
+web3forms_access_key: ""
 timezone: Europe/Dublin
 
 permalink: /blog/:title/
