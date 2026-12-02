@@ -6,7 +6,7 @@ author: Roberto Reyes Lucas
 lang: en
 
 # Consultation form on /services/ (web3forms.com). Leave empty to fall back to email.
-web3forms_access_key: ""
+web3forms_access_key: "43282918-01c9-4eb0-b1f7-dd69b9b65373"
 timezone: Europe/Dublin
 
 permalink: /blog/:title/
