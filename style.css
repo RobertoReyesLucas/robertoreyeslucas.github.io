@@ -1535,3 +1535,121 @@ label.plan:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--bor
 
 /* Legal pages */
 .legal .post-body table + p { margin-top: 1.6em; }
+
+/* ---------- Chat demo ---------- */
+.demo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  padding: clamp(28px, 5vw, 48px);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 8px);
+  background:
+    radial-gradient(90% 90% at 100% 100%, var(--accent-soft), transparent 70%),
+    var(--bg-elev);
+}
+.demo-text .section-num { margin-bottom: 8px; }
+.demo-text h2 { margin-bottom: 16px; }
+.demo-text p:not(.section-num) { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 24px; max-width: 52ch; }
+.demo-text .btn { border: 0; cursor: pointer; font-family: inherit; }
+.demo-chips {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.demo-chip {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.975rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+.demo-chip::before { content: "\201C"; color: var(--accent); margin-right: 2px; }
+.demo-chip::after { content: "\201D"; color: var(--accent); margin-left: 2px; }
+.demo-chip:hover { border-color: var(--accent); color: var(--accent); transform: translateX(3px); }
+.demo-note { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
+.demo-status { margin: 12px 0 0; font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+.demo-status:empty { display: none; }
+@media (min-width: 861px) {
+  .demo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+}
+
+.chat-launcher {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.chat-launcher:hover { background: var(--accent-strong); transform: translateY(-2px); }
+.chat-launcher svg { width: 28px; height: 28px; }
+.chat-launcher[hidden] { display: none; }
+
+/* n8n chat widget, matched to the site theme */
+html:root {
+  --chat--font-family: var(--font-body);
+  --chat--color--primary: var(--accent);
+  --chat--color--primary-shade-50: var(--accent-strong);
+  --chat--color--primary--shade-100: var(--accent-strong);
+  --chat--color--secondary: var(--accent);
+  --chat--color-secondary-shade-50: var(--accent-strong);
+  --chat--color-typing: var(--text-muted);
+  --chat--border-radius: var(--radius-sm);
+  --chat--window--width: 380px;
+  --chat--window--height: 560px;
+  --chat--window--z-index: 60;
+  --chat--window--border: 1px solid var(--border);
+  --chat--window--border-radius: var(--radius);
+  --chat--header--background: var(--bg-soft);
+  --chat--header--color: var(--text);
+  --chat--header--border-bottom: 1px solid var(--border);
+  --chat--heading--font-size: 1.35rem;
+  --chat--subtitle--font-size: 0.875rem;
+  --chat--subtitle--line-height: 1.5;
+  --chat--body--background: var(--bg);
+  --chat--message--font-size: 0.95rem;
+  --chat--message--padding: 12px 14px;
+  --chat--message--bot--background: var(--bg-elev);
+  --chat--message--bot--color: var(--text);
+  --chat--message--bot--border: 1px solid var(--border);
+  --chat--message--user--background: var(--accent);
+  --chat--message--user--color: var(--accent-contrast);
+  --chat--input--background: var(--bg-elev);
+  --chat--input--container--background: var(--bg-elev);
+  --chat--input--text-color: var(--text);
+  --chat--input--send--button--background: var(--bg-elev);
+  --chat--input--send--button--color: var(--accent);
+  --chat--input--send--button--background-hover: var(--bg-soft);
+  --chat--input--send--button--color-hover: var(--accent-strong);
+  --chat--footer--background: var(--bg-elev);
+  --chat--footer--color: var(--text-muted);
+  --chat--footer--border-top: 1px solid var(--border);
+  --chat--toggle--size: 60px;
+  --chat--toggle--background: var(--accent);
+  --chat--toggle--hover--background: var(--accent-strong);
+  --chat--toggle--active--background: var(--accent-strong);
+  --chat--toggle--color: var(--accent-contrast);
+}
+.chat-window .chat-heading h1 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.01em; }
+@media (max-width: 480px) {
+  html:root { --chat--window--width: calc(100vw - 32px); --chat--window--height: min(560px, calc(100vh - 120px)); }
+}

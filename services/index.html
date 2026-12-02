@@ -146,6 +146,30 @@ description: "Websites and AI chatbots for small businesses in Ireland. Fixed se
       </ul>
     </section>
 
+    <section class="section container" id="demo" aria-labelledby="demo-title">
+      <div class="demo">
+        <div class="demo-text">
+          <p class="section-num">Live demo</p>
+          <h2 id="demo-title">Try the AI chatbot</h2>
+          <p>This is the same kind of assistant I build for clients. Ask it about my packages and prices, or ask to speak to a person and see how the handoff works.</p>
+          <button class="btn btn-primary js-chat-open" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12Z"/></svg>
+            Open the chat
+          </button>
+        </div>
+        <div class="demo-prompts">
+          <p class="plans-title" id="demo-prompts-title">Or try one of these</p>
+          <ul class="demo-chips" aria-labelledby="demo-prompts-title">
+            <li><button class="demo-chip js-chat-ask" type="button">How much is the Full Pack?</button></li>
+            <li><button class="demo-chip js-chat-ask" type="button">I'd like a quote for my business</button></li>
+            <li><button class="demo-chip js-chat-ask" type="button">Can I speak to a person?</button></li>
+          </ul>
+          <p class="demo-note">The assistant is an AI, so its answers may not always be perfect. Please don't share sensitive information in the chat. See my <a href="/privacy/">privacy notice</a>.</p>
+          <p class="demo-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
     <section class="section container" id="process" aria-labelledby="process-title">
       <div class="section-head">
         <p class="section-num">Process</p>
@@ -273,3 +297,8 @@ description: "Websites and AI chatbots for small businesses in Ireland. Fixed se
         </form>
       </div>
     </section>
+
+    <button class="chat-launcher js-chat-open" type="button" aria-label="Open the AI chat demo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+    </button>
+    <script type="module" src="/assets/chat-demo.js"></script>

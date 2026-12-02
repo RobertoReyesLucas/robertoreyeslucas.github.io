@@ -27,6 +27,8 @@ If you have any questions about this notice or about your information, you can c
 
 **When you email me directly**, I receive your email address, your name if it's included, and anything you write in your message.
 
+**When you use the chatbot demo** on the Services page, I collect the messages you write and a random session ID that links them into one conversation. If you give the chatbot your name, email address or phone number, I collect those too.
+
 **When you visit this website**, it is hosted on GitHub Pages. GitHub may record technical information such as your IP address to keep the service secure and working. I don't have access to this information and I don't use it.
 
 I don't use analytics, advertising or tracking cookies on this website.
@@ -38,6 +40,7 @@ I don't use analytics, advertising or tracking cookies on this website.
 | To reply to your enquiry, arrange a consultation and prepare a quote | Taking steps at your request before entering into a contract (Article 6(1)(b) GDPR) |
 | To provide the services you buy from me and to manage our working relationship | Performance of a contract (Article 6(1)(b) GDPR) |
 | To keep business and tax records | Compliance with a legal obligation (Article 6(1)(c) GDPR) |
+| To answer your questions in the chatbot demo and, if you ask for it, pass your enquiry to me | Taking steps at your request before entering into a contract (Article 6(1)(b) GDPR) |
 | To keep a record of our correspondence in case of questions or disputes | My legitimate interests in running my business (Article 6(1)(f) GDPR) |
 
 I will never sell your information or use it for marketing unless you have asked me to.
@@ -53,6 +56,8 @@ I only share your information with the service providers I need to run this webs
 - **Web3Forms** (operated by Web3Creative, India), which delivers the messages sent through the consultation form to my email inbox.
 - **Google** (Gmail), which I use for email and where our correspondence is stored.
 - **GitHub** (GitHub, Inc.), which hosts this website.
+- **The services that run the chatbot demo**: the automation software that processes your messages (n8n, on a cloud server) and the AI service that writes the replies.
+- **jsDelivr**, which delivers the chat window's code to your browser when you open the chatbot demo.
 
 These providers act on my behalf and may only use your information to provide their service. I may also share information if the law requires it, for example with Revenue.
 
@@ -63,6 +68,7 @@ Some of these providers may process your information outside the European Econom
 ## How long I keep your information
 
 - **Enquiries that don't lead to any work**: I delete them within 12 months of our last contact.
+- **Chatbot conversations**: I delete them within 12 months.
 - **Clients**: I keep your information for as long as we work together and then for six years, which is how long Irish tax law requires business records to be kept.
 
 ## Your rights
@@ -88,7 +94,12 @@ Data Protection Commission<br>
 
 ## Cookies and local storage
 
-This website doesn't use cookies. If you switch between the light and dark theme, your choice is saved in your own browser's local storage so that the website remembers it next time. This information stays on your device and is never sent to me. The fonts on this website are hosted on the website itself, so no information is sent to third-party font services.
+This website doesn't use cookies. It uses your browser's local storage in two cases:
+
+- If you switch between the light and dark theme, your choice is saved so that the website remembers it next time. This stays on your device and is never sent to me.
+- If you open the chatbot demo, a random session ID is saved so that the chat can continue your conversation. It's sent with your messages, but it doesn't identify you on its own.
+
+The fonts on this website are hosted on the website itself. The chat window's code is only downloaded from jsDelivr when you open the chatbot demo.
 
 ## Automated decisions
 
