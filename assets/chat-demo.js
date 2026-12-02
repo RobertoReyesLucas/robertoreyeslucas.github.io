@@ -35,7 +35,7 @@ function loadChat() {
         showWelcomeScreen: false,
         initialMessages: [
           "Hi there! 👋 I'm Roberto's AI assistant.",
-          'Ask me about websites, AI chatbots or automation for your business.'
+          'Curious how an AI assistant like me could capture leads on your own website? Ask me anything about services, pricing, or book a free consultation!'
         ],
         i18n: {
           en: {
