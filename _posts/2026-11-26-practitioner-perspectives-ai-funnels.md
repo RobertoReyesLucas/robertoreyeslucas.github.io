@@ -75,7 +75,7 @@ When I asked what single piece of advice he would give a small business, he said
 
 This post reflects the experience of one practitioner, whose clients are mainly in health and professional services, so it cannot be generalised to every sector. Some of his answers, particularly on results and return on investment, are professional estimates rather than measured data. Even so, the interview shows how these systems work once they are running, which my consumer survey could not do.
 
-His comments on transparency and data protection lead into the final part of this series. In part five, I look at the ethics and governance of autonomous marketing, including privacy and first-party data, and at why these funnels are likely to stay hybrid, with a person kept in the loop.
+His comments on transparency and data protection lead into the final part of this series. In [part five](/blog/future-full-funnel-autonomous-marketing/), I look at the ethics and governance of autonomous marketing, including privacy and first-party data, and at why these funnels are likely to stay hybrid, with a person kept in the loop.
 
 ## References
 
