@@ -1517,6 +1517,9 @@ label.plan:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--bor
 .services-band p { color: var(--text-muted); margin: 0; max-width: 60ch; }
 .services-band p.card-kicker { margin-bottom: 10px; color: var(--accent); }
 .services-band .cta-row { justify-content: flex-start; }
+.prose p.eyebrow { color: var(--accent-strong); max-width: none; }
+.home-services { padding-bottom: clamp(56px, 8vw, 96px); margin-top: calc(-1 * clamp(24px, 4vw, 48px)); }
+.home-services .services-band p:not(.card-kicker) { color: var(--text); font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.45; font-family: var(--font-display); }
 
 @media (min-width: 640px) {
   .field-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
