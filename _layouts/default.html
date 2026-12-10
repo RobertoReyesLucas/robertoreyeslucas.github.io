@@ -75,22 +75,72 @@
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
+    "@id": "{{ '/services/' | absolute_url }}#service",
     "name": "Roberto Reyes Lucas · Web Design & AI Chatbots",
     "description": {{ desc | jsonify }},
     "url": "{{ page.url | absolute_url }}",
     "image": {{ share_image | jsonify }},
     "email": "reyeslucasroberto@gmail.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "IE" },
     "areaServed": { "@type": "Country", "name": "Ireland" },
-    "founder": { "@id": "https://robertoreyeslucas.github.io/#person", "@type": "Person", "name": "Roberto Reyes Lucas", "url": "https://robertoreyeslucas.github.io/" },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Website and AI chatbot packages",
-      "itemListElement": [
-        { "@type": "Offer", "name": "AI Web Chatbot", "price": "290", "priceCurrency": "EUR", "description": "One-off setup. Monthly care plan from €99." },
-        { "@type": "Offer", "name": "Modern Business Website", "price": "490", "priceCurrency": "EUR", "description": "One-off setup. Monthly care plans from €79." },
-        { "@type": "Offer", "name": "Full Pack: Website + AI Chatbot", "price": "690", "priceCurrency": "EUR", "description": "One-off setup. Monthly care plans from €129. First month of maintenance free." }
-      ]
-    }
+    "priceRange": "€290–€690",
+    "founder": { "@id": "https://robertoreyeslucas.github.io/#person" },
+    "makesOffer": [
+        {
+          "@type": "Offer",
+          "name": "AI Web Chatbot",
+          "price": 290,
+          "priceCurrency": "EUR",
+          "url": "{{ '/services/' | absolute_url }}#packages",
+          "itemOffered": { "@type": "Service", "name": "AI Web Chatbot", "description": "A chat assistant added to an existing website that answers questions, captures leads and emails them to the business owner." },
+          "priceSpecification": [
+            { "@type": "UnitPriceSpecification", "name": "One-off setup", "price": 290, "priceCurrency": "EUR" },
+            { "@type": "UnitPriceSpecification", "name": "Chatbot Care", "price": 99, "priceCurrency": "EUR", "unitCode": "MON", "unitText": "month" }
+          ]
+        },
+        {
+          "@type": "Offer",
+          "name": "Modern Business Website",
+          "price": 490,
+          "priceCurrency": "EUR",
+          "url": "{{ '/services/' | absolute_url }}#packages",
+          "itemOffered": { "@type": "Service", "name": "Modern Business Website", "description": "A fast, mobile-first custom website on one page with up to 5 sections, with local SEO, a contact form and speed optimisation." },
+          "priceSpecification": [
+            { "@type": "UnitPriceSpecification", "name": "One-off setup", "price": 490, "priceCurrency": "EUR" },
+            { "@type": "UnitPriceSpecification", "name": "Standard Care", "price": 79, "priceCurrency": "EUR", "unitCode": "MON", "unitText": "month" },
+            { "@type": "UnitPriceSpecification", "name": "Care + Ongoing SEO", "price": 129, "priceCurrency": "EUR", "unitCode": "MON", "unitText": "month" }
+          ]
+        },
+        {
+          "@type": "Offer",
+          "name": "Full Pack: Website + AI Chatbot",
+          "price": 690,
+          "priceCurrency": "EUR",
+          "url": "{{ '/services/' | absolute_url }}#packages",
+          "itemOffered": { "@type": "Service", "name": "Full Pack: Website + AI Chatbot", "description": "A custom business website with the AI Web Chatbot integrated. First month of maintenance free." },
+          "priceSpecification": [
+            { "@type": "UnitPriceSpecification", "name": "One-off setup", "price": 690, "priceCurrency": "EUR" },
+            { "@type": "UnitPriceSpecification", "name": "Standard Care", "price": 129, "priceCurrency": "EUR", "unitCode": "MON", "unitText": "month" },
+            { "@type": "UnitPriceSpecification", "name": "Care + Ongoing SEO", "price": 179, "priceCurrency": "EUR", "unitCode": "MON", "unitText": "month" }
+          ]
+        }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {%- for item in site.data.services_faq %}
+      {
+        "@type": "Question",
+        "name": {{ item.q | jsonify }},
+        "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} }
+      }{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+    ]
   }
   </script>
   {%- endif %}

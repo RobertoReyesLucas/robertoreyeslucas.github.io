@@ -200,34 +200,12 @@ description: "Websites and AI chatbots for small businesses in Ireland. Fixed se
         <h2 id="faq-title">Common questions</h2>
       </div>
       <div class="faq">
+        {%- for item in site.data.services_faq %}
         <details>
-          <summary>Do I need a new website to add the chatbot?</summary>
-          <p>No. The AI Web Chatbot is added to your existing website as a small chat widget, so you can keep the site you already have.</p>
+          <summary>{{ item.q }}</summary>
+          <p>{{ item.a }}</p>
         </details>
-        <details>
-          <summary>What happens when the chatbot can't answer a question?</summary>
-          <p>It offers to pass the conversation to you. You get an email straight away with the customer's details and what they asked, so you can follow up yourself.</p>
-        </details>
-        <details>
-          <summary>What if I need more than one page?</summary>
-          <p>Your website comes as one page with up to 5 sections, which is enough for most small businesses. If you want separate pages, for example for each service or for a menu, each extra page is €60. We can agree what you need in the free consultation.</p>
-        </details>
-        <details>
-          <summary>Can my website sell products or take bookings?</summary>
-          <p>Every website includes a contact form, so customers can send you an enquiry straight away and you get it by email. If you also want customers to buy products or book and pay directly on your website, I'll give you a separate quote for that.</p>
-        </details>
-        <details>
-          <summary>Is there a minimum contract?</summary>
-          <p>No. Monthly plans have no lock-in, and you can cancel anytime with 30 days' notice.</p>
-        </details>
-        <details>
-          <summary>Do you charge VAT?</summary>
-          <p>No. The prices on this page are final, with no VAT added.</p>
-        </details>
-        <details>
-          <summary>What's the difference between the two monthly plans?</summary>
-          <p>Standard Care keeps your website hosted, backed up, secure and updated, and covers content edits. Care + Ongoing SEO adds monthly work to improve your position on Google, focused on local searches in Ireland, with a monthly ranking check-in.</p>
-        </details>
+        {%- endfor %}
       </div>
     </section>
 
