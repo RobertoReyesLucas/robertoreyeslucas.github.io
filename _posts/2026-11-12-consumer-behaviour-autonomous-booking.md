@@ -5,6 +5,7 @@ date: 2026-11-12 09:00:00 +0000
 series: ai-lead-management
 part: 3
 seo_title: "Will Consumers Trust a Chatbot With Their Details?"
+meta_description: "Results from my survey of 35 consumers: 71% think a chatbot is faster than a form, yet only 3% would choose one to book or ask for a quote."
 ---
 
 In part one, I quoted a survey in which 86% of consumers said they preferred a chatbot to a form or had no preference. In part two, I argued that this preference tends to break down at one specific moment, when the bot asks for personal details. For this post, I wanted to test both ideas with my own data.

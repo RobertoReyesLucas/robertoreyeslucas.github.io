@@ -4,6 +4,7 @@ description: "Why people say they prefer chatbots, then hesitate to share their 
 date: 2026-10-28 09:00:00 +0000
 series: ai-lead-management
 part: 2
+meta_description: "Why people say they prefer chatbots but hesitate to share their details, and a five-step framework for building trust in conversational lead capture."
 ---
 
 In part one, I described a paradox. In a 2019 survey, 86% of US consumers said they preferred a chatbot to a form or had no preference. Yet around a third of US consumers had used chatbots and, based on that experience, decided to use them less or not at all.

@@ -5,6 +5,7 @@ date: 2026-12-08 09:00:00 +0000
 series: ai-lead-management
 part: 5
 seo_title: "Autonomous Marketing: Ethics, Privacy & Strategy"
+meta_description: "How to keep an autonomous funnel legal and trusted: the privacy paradox, first-party data governance and why the future of lead capture is hybrid."
 ---
 
 Over the last four posts, I have followed one idea from theory into practice. [Part one](/blog/evolution-of-lead-capture/) traced how lead capture moved from static forms to autonomous funnels. [Part two](/blog/trust-gap-conversational-ai/) asked why consumers hesitate to trust them, and in [part three](/blog/consumer-behaviour-autonomous-booking/) my own survey put numbers on that hesitation. In [part four](/blog/practitioner-perspectives-ai-funnels/), a practitioner showed me what happens once these systems are actually running.

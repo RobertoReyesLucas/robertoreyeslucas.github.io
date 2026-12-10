@@ -6,6 +6,7 @@ series: ai-lead-management
 part: 4
 last_modified_at: 2026-12-08 09:00:00 +0000
 seo_title: "Implementing AI Funnels in Real Campaigns"
+meta_description: "What it really takes to make a chatbot work for a business: team adoption, data protection, costs and the ten-minute rule."
 ---
 
 In [part three](/blog/consumer-behaviour-autonomous-booking/), my survey showed that consumers want two things from a chatbot: to be told it is an AI, and to be able to reach a person when it matters. Eight in ten of my respondents said they would be more willing to use one if they could switch to a human at any time. That left me with two questions. Can businesses actually offer that, and does real campaign data match what consumers say?
