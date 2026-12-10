@@ -27,7 +27,7 @@ If you have any questions about this notice or about your information, you can c
 
 **When you email me directly**, I receive your email address, your name if it's included, and anything you write in your message.
 
-**When you use the chatbot demo** on the Services page, I collect the messages you write and a random session ID that links them into one conversation. If you give the chatbot your name, email address or phone number, I collect those too.
+**When you use the chatbot demo** on this website, I collect the messages you write and a random session ID that links them into one conversation. If you give the chatbot your name, email address or phone number, I collect those too.
 
 **When you visit this website**, it is hosted on GitHub Pages. GitHub may record technical information such as your IP address to keep the service secure and working. I don't have access to this information and I don't use it.
 

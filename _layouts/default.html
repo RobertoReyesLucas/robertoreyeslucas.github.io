@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- if page.title %}
+  {%- if page.seo_title %}
+  {%- assign full_title = page.seo_title -%}
+  {%- elsif page.title %}
   {%- assign full_title = page.title | append: " | Roberto Reyes Lucas" -%}
   {%- else %}
   {%- assign full_title = site.title -%}
@@ -128,12 +130,15 @@
   }
   </script>
 
+  {%- endif %}
+  {%- if page.faq_data and site.data[page.faq_data] %}
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {%- for item in site.data.services_faq %}
+      {%- for item in site.data[page.faq_data] %}
       {
         "@type": "Question",
         "name": {{ item.q | jsonify }},

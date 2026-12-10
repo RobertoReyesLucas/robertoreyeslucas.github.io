@@ -1,0 +1,9 @@
+# FAQ on /ai-chatbot-for-small-business/. Used for both the page and its FAQPage structured data.
+- q: "Does the chatbot tell visitors it's an AI?"
+  a: "Yes. It introduces itself as an AI assistant in its first message. Your customers know who they're talking to, and under the EU AI Act they have to be told."
+- q: "Can the chatbot confirm bookings or take payments?"
+  a: "No. It doesn't confirm bookings or take payments. It collects the customer's details and what they want, and passes the request to you by email so you can confirm it yourself."
+- q: "How do I update what the chatbot knows?"
+  a: "Send me the changes, such as new prices, opening hours or services. Monthly updates to what your chatbot knows are included in the monthly plan."
+- q: "Does it work on mobile phones?"
+  a: "Yes. The chat window adapts to the screen, so customers can use it on a phone as easily as on a computer."
