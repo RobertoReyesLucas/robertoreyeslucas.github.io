@@ -4,6 +4,7 @@ description: "From static landing pages to autonomous funnels: how artificial in
 date: 2026-10-12 09:00:00 +0100
 series: ai-lead-management
 part: 1
+seo_title: "From Landing Pages to Autonomous Funnels"
 ---
 
 Despite major advances in programmatic advertising and AI-driven audience targeting, the destination for many digital campaigns remains remarkably basic: the static landing page. Marketing teams spend thousands of euros driving high-quality traffic to their websites, only for prospects to fill out a form and wait hours or even days for a reply.

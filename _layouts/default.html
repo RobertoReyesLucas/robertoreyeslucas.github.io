@@ -1,21 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IE">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- if page.seo_title %}
   {%- assign full_title = page.seo_title -%}
+  {%- elsif page.layout == 'post' %}
+  {%- assign full_title = page.title -%}
   {%- elsif page.title %}
   {%- assign full_title = page.title | append: " | Roberto Reyes Lucas" -%}
   {%- else %}
   {%- assign full_title = site.title -%}
   {%- endif %}
-  {%- assign desc = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 170 -%}
+  {%- assign desc = page.meta_description | default: page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 170 -%}
   {%- assign share_image = page.image | default: "/assets/roberto-reyes-lucas.jpg" | absolute_url -%}
   <title>{{ full_title }}</title>
   <meta name="description" content="{{ desc | escape }}">
   <meta name="author" content="Roberto Reyes Lucas">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow{% endif %}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
