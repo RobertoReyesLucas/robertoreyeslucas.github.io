@@ -1748,3 +1748,16 @@ p.price-more { margin: 0 0 20px; font-size: 0.95rem; font-weight: 500; }
 @media (max-width: 1040px) {
   .nav-links li.nav-wide { display: none; }
 }
+
+/* Note after each post */
+.post-outro {
+  margin: 48px 0 0;
+  padding: 20px 24px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: var(--bg-soft);
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.post-outro p { margin: 0; }
